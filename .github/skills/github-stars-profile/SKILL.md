@@ -7,6 +7,12 @@ description: Prepare and safely upload GitHub Stars profile contributions for an
 
 Collect evidence, prepare editable inventories, obtain approval, then upload and verify contributions using the GitHub Stars API. Use tools available in the current agent environment; prefer `gh` for GitHub repository research and public HTTP requests for source websites.
 
+## When to Use
+
+Use this skill to prepare a GitHub Stars renewal, collect and review profile contributions, or sync approved blog posts, public repositories, events and awards to a Stars profile. Do not use it for starring repositories, editing a profile README, or general contribution graph questions.
+
+For legacy blog-only inventory notes and request examples, read [the Stars API guide](references/stars-api-guide.md) when working from that inventory; follow this skill's current API contract and safety gates if they differ.
+
 ## Safety and scope gates
 
 - Treat preparation, read-only API testing and live uploads as separate actions. Obtain explicit approval of the selected entries before writing to the profile. A request to collect or recommend contributions is not upload approval.
